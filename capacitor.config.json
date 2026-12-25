@@ -1,0 +1,6 @@
+{
+  "appId": "com.fqswn.myapp",
+  "appName": "MyApp",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
